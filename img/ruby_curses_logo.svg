@@ -1,51 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Background -->
-  <rect x="0" y="0" width="200" height="200" fill="#1e1e1e"/>
-  
-  <!-- Terminal window frame -->
-  <rect x="30" y="30" width="140" height="140" rx="8" fill="#0d0d0d" stroke="#444" stroke-width="2"/>
-  
-  <!-- Ruby logo floating -->
-  <g transform="translate(100, 60)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="3s" repeatCount="indefinite"/>
-      <!-- Ruby logo shape - more accurate -->
-      <g transform="scale(1.5)">
-        <path d="M -15,-15 L 0,-20 L 15,-15 L 20,0 L 15,15 L 0,20 L -15,15 L -20,0 Z" fill="#CC342D"/>
-        <path d="M -15,-15 L 0,-20 L 0,0 L -20,0 Z" fill="#e64c4c"/>
-        <path d="M 0,-20 L 15,-15 L 20,0 L 0,0 Z" fill="#cc342d"/>
-        <path d="M 20,0 L 15,15 L 0,20 L 0,0 Z" fill="#b32d2d"/>
-        <path d="M 0,20 L -15,15 L -20,0 L 0,0 Z" fill="#a02825"/>
-        <circle cx="0" cy="0" r="5" fill="#fff" opacity="0.3"/>
-      </g>
-    </g>
-  </g>
-  
-  <!-- Curses window elements -->
-  <g stroke="#00ff00" stroke-width="1" fill="none">
-    <!-- Window border -->
-    <rect x="50" y="90" width="100" height="60" stroke-dasharray="2,2">
-      <animate attributeName="stroke-dashoffset" values="0;4" dur="1s" repeatCount="indefinite"/>
-    </rect>
-    
-    <!-- Corner decorations -->
-    <text x="50" y="90" font-family="monospace" font-size="12" fill="#00ff00">┌</text>
-    <text x="145" y="90" font-family="monospace" font-size="12" fill="#00ff00">┐</text>
-    <text x="50" y="150" font-family="monospace" font-size="12" fill="#00ff00">└</text>
-    <text x="145" y="150" font-family="monospace" font-size="12" fill="#00ff00">┘</text>
-  </g>
-  
-  <!-- Menu items inside -->
-  <g font-family="monospace" font-size="10" fill="#00ff00">
-    <text x="60" y="110" opacity="0.8">[ ] Option 1</text>
-    <text x="60" y="125" font-weight="bold">[█] Option 2</text>
-    <text x="60" y="140" opacity="0.8">[ ] Option 3</text>
-  </g>
-  
-  <!-- Extension indicator -->
-  <text x="100" y="170" font-family="monospace" font-size="10" fill="#666" text-anchor="middle">Class Extension</text>
-  
-  <!-- Text -->
-  <text x="100" y="185" font-family="monospace" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">Ruby Curses</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0a0a14"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0453a"/>
+      <stop offset="100%" style="stop-color:#9b1c1c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <!-- Two curses windows with coloured lines -->
+  <rect x="66" y="54" width="96" height="72" rx="4" fill="#0a0a14" stroke="#888" stroke-width="2"/>
+  <rect x="66" y="54" width="96" height="12" rx="4" fill="#888"/>
+  <rect x="94" y="82" width="98" height="76" rx="4" fill="#0a0a14" stroke="url(#ring)" stroke-width="3"/>
+  <rect x="102" y="94" width="60" height="8" fill="#f4ead8"/>
+  <rect x="98" y="108" width="90" height="14" fill="url(#ring)"/>
+  <rect x="104" y="112" width="50" height="6" fill="#0a0a14"/>
+  <rect x="102" y="128" width="72" height="8" fill="#888"/>
+  <rect x="102" y="142" width="44" height="8" fill="#e0453a"/>
+  <text x="128" y="210" font-family="monospace" font-size="24" font-weight="bold" fill="url(#ring)" text-anchor="middle" letter-spacing="3">curses</text>
+  <text x="128" y="228" font-family="monospace" font-size="8" fill="#888" text-anchor="middle">easy curses for Ruby</text>
 </svg>
